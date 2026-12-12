@@ -144,7 +144,7 @@ resource "google_secret_manager_secret_iam_member" "youtube_api_key" {
 resource "google_cloud_run_v2_service" "watchlist" {
   name                = var.service_name
   location            = var.region
-  ingress             = "INGRESS_TRAFFIC_ALL"
+  ingress             = "INGRESS_TRAFFIC_INTERNAL_ONLY"
   deletion_protection = false
   labels              = local.labels
 
